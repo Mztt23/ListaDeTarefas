@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Lista de Tarefas</string>
+    <string name="add_task">Adicionar Tarefa</string>
+    <string name="task_name_hint">Nome da Tarefa</string>
+    <string name="description_hint">Descrição</string>
+    <string name="complete_button">Concluir</string>
+    <string name="completed_button">Concluída</string>
+    <string name="add_task_dialog_title">Adicionar Nova Tarefa</string>
+    <string name="add_button">Adicionar</string>
+    <string name="cancel_button">Cancelar</string>
+    <string name="empty_fields_error">Por favor, preencha todos os campos</string>
+    <string name="task_completed">Tarefa marcada como concluída</string>
+</resources>
